@@ -8,7 +8,7 @@ def main():
     client = OpenAI(
         # If you use a model in the China (Beijing) region, you must use an API key from the China (Beijing) region. You can obtain the API key from: https://bailian.console.alibabacloud.com/?tab=model#/api-key
         # If you have not configured the environment variable, replace the value with your Model Studio API key: api_key="sk-xxx"
-        api_key=os.getenv("OPENAI_API_KEY", "sk-88f0ac7465964de58fe487e66d24ea05"),
+        api_key=os.getenv("OPENAI_API_KEY", "xx"),
         # If you use a model in the China (Beijing) region, you must replace the URL with: https://dashscope.aliyuncs.com/compatible-mode/v1
         base_url=os.getenv("OPENAI_BASE_URL", "https://dashscope-intl.aliyuncs.com/compatible-mode/v1")
     )
